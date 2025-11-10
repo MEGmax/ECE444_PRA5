@@ -1,0 +1,401 @@
+test_case,label,text,call_num,latency,status_code,response
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,1,0.06520485877990723,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,2,0.060295820236206055,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,3,0.05614209175109863,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,4,0.056546926498413086,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,5,0.07301092147827148,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,6,0.06536698341369629,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,7,0.061079978942871094,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,8,0.05988001823425293,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,9,0.05632281303405762,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,10,0.06387186050415039,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,11,0.05524587631225586,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,12,0.05665302276611328,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,13,0.05554699897766113,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,14,0.05591225624084473,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,15,0.05726194381713867,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,16,0.06805610656738281,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,17,0.05915212631225586,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,18,0.05998110771179199,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,19,0.06010174751281738,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,20,0.0598452091217041,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,21,0.06019306182861328,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,22,0.06001687049865723,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,23,0.05996084213256836,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,24,0.056236982345581055,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,25,0.0595090389251709,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,26,0.06050300598144531,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,27,0.05996084213256836,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,28,0.06011605262756348,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,29,0.06321096420288086,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,30,0.05980801582336426,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,31,0.060072898864746094,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,32,0.05960702896118164,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,33,0.06496787071228027,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,34,0.05926203727722168,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,35,0.06348323822021484,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,36,0.06013679504394531,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,37,0.05533885955810547,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,38,0.05620598793029785,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,39,0.056218862533569336,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,40,0.060318946838378906,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,41,0.05538797378540039,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,42,0.0563206672668457,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,43,0.0560450553894043,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,44,0.06148672103881836,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,45,0.058695077896118164,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,46,0.06345796585083008,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,47,0.05612492561340332,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,48,0.05636119842529297,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,49,0.05562019348144531,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,50,0.05580902099609375,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,51,0.05667304992675781,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,52,0.059841156005859375,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,53,0.0600128173828125,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,54,0.060266971588134766,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,55,0.05943799018859863,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,56,0.06023716926574707,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,57,0.06107902526855469,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,58,0.05950427055358887,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,59,0.05900692939758301,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,60,0.05571103096008301,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,61,0.0645449161529541,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,62,0.059250831604003906,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,63,0.055898189544677734,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,64,0.05634284019470215,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,65,0.05594992637634277,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,66,0.05592083930969238,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,67,0.056005001068115234,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,68,0.05628013610839844,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,69,0.05621504783630371,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,70,0.05561423301696777,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,71,0.05565476417541504,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,72,0.05617403984069824,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,73,0.05640888214111328,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,74,0.05556201934814453,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,75,0.05606889724731445,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,76,0.05613398551940918,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,77,0.055715084075927734,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,78,0.056012868881225586,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,79,0.05598807334899902,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,80,0.056053876876831055,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,81,0.057099103927612305,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,82,0.06130504608154297,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,83,0.0586700439453125,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,84,0.06037092208862305,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,85,0.05834221839904785,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,86,0.05855894088745117,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,87,0.06224632263183594,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,88,0.05905294418334961,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,89,0.05970501899719238,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,90,0.06001615524291992,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,91,0.05562996864318848,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,92,0.055993080139160156,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,93,0.05597972869873047,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,94,0.05647706985473633,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,95,0.06010103225708008,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,96,0.057080984115600586,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,97,0.05869793891906738,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,98,0.05982375144958496,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,99,0.058377981185913086,200,{'label': 'FAKE'}
+1,fake,Breaking: Scientists discover that the moon is made of cheese!,100,0.06258797645568848,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,1,0.058897972106933594,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,2,0.06365275382995605,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,3,0.05567121505737305,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,4,0.055871009826660156,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,5,0.05598282814025879,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,6,0.05594182014465332,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,7,0.056043148040771484,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,8,0.05858492851257324,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,9,0.06130099296569824,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,10,0.05626392364501953,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,11,0.059844255447387695,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,12,0.05597186088562012,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,13,0.055912017822265625,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,14,0.05592179298400879,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,15,0.056433916091918945,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,16,0.06113100051879883,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,17,0.05951213836669922,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,18,0.0601499080657959,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,19,0.060461997985839844,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,20,0.059168100357055664,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,21,0.06018805503845215,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,22,0.05965375900268555,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,23,0.05944108963012695,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,24,0.0605466365814209,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,25,0.05974912643432617,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,26,0.05977892875671387,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,27,0.06032419204711914,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,28,0.05994606018066406,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,29,0.060051918029785156,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,30,0.05990910530090332,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,31,0.059397220611572266,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,32,0.056871891021728516,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,33,0.0601038932800293,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,34,0.05927920341491699,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,35,0.05991983413696289,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,36,0.059966087341308594,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,37,0.0600130558013916,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,38,0.06011176109313965,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,39,0.06088685989379883,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,40,0.06068086624145508,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,41,0.05808210372924805,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,42,0.06407618522644043,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,43,0.06021928787231445,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,44,0.06010794639587402,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,45,0.0592041015625,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,46,0.05566692352294922,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,47,0.05687999725341797,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,48,0.05974602699279785,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,49,0.0638120174407959,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,50,0.060517072677612305,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,51,0.059436798095703125,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,52,0.06423616409301758,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,53,0.059877872467041016,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,54,0.060510873794555664,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,55,0.06657791137695312,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,56,0.0643610954284668,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,57,0.06006193161010742,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,58,0.06035900115966797,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,59,0.06206536293029785,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,60,0.06678605079650879,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,61,0.0628499984741211,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,62,0.06540608406066895,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,63,0.05940604209899902,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,64,0.07938289642333984,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,65,0.06019711494445801,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,66,0.06289887428283691,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,67,0.06056499481201172,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,68,0.05997800827026367,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,69,0.06429219245910645,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,70,0.06337785720825195,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,71,0.28729796409606934,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,72,0.20905709266662598,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,73,0.05972790718078613,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,74,0.0595400333404541,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,75,0.057675838470458984,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,76,0.06031203269958496,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,77,0.05843520164489746,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,78,0.05928921699523926,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,79,0.06031203269958496,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,80,0.06093716621398926,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,81,0.05968928337097168,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,82,0.059072017669677734,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,83,0.05620098114013672,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,84,0.056617021560668945,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,85,0.059454917907714844,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,86,0.06013178825378418,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,87,0.061177968978881836,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,88,0.05892491340637207,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,89,0.06342101097106934,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,90,0.06429409980773926,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,91,0.06070089340209961,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,92,0.059721946716308594,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,93,0.05978703498840332,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,94,0.05997204780578613,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,95,0.06251192092895508,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,96,0.061499834060668945,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,97,0.0757291316986084,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,98,0.06382584571838379,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,99,0.05986905097961426,200,{'label': 'FAKE'}
+2,fake,Exclusive: Government to replace all water with soda by 2026.,100,0.060060739517211914,200,{'label': 'FAKE'}
+3,real,It is often very hot during the summer months in Australia.,1,0.06393218040466309,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,2,0.06065797805786133,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,3,0.05945301055908203,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,4,0.05944490432739258,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,5,0.055142879486083984,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,6,0.06385684013366699,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,7,0.06399202346801758,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,8,0.056600093841552734,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,9,0.06096792221069336,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,10,0.05915498733520508,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,11,0.06070208549499512,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,12,0.06387209892272949,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,13,0.06278586387634277,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,14,0.059685707092285156,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,15,0.060138702392578125,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,16,0.05583620071411133,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,17,0.05875515937805176,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,18,0.06429600715637207,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,19,0.06112384796142578,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,20,0.06025862693786621,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,21,0.06555795669555664,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,22,0.058708906173706055,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,23,0.06004977226257324,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,24,0.059686899185180664,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,25,0.060366153717041016,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,26,0.06026506423950195,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,27,0.05936908721923828,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,28,0.06030082702636719,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,29,0.06450200080871582,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,30,0.059545278549194336,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,31,0.05969882011413574,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,32,0.05936002731323242,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,33,0.06082582473754883,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,34,0.0634303092956543,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,35,0.06770491600036621,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,36,0.06100797653198242,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,37,0.058847904205322266,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,38,0.06800413131713867,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,39,0.06748199462890625,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,40,0.0639963150024414,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,41,0.062087059020996094,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,42,0.06362676620483398,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,43,0.06778311729431152,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,44,0.06798076629638672,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,45,0.07828378677368164,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,46,0.06566309928894043,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,47,0.06397700309753418,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,48,0.06379413604736328,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,49,0.05911898612976074,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,50,0.059187889099121094,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,51,0.06373190879821777,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,52,0.057318925857543945,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,53,0.05731320381164551,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,54,0.05977010726928711,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,55,0.058743953704833984,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,56,0.06141304969787598,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,57,0.06170082092285156,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,58,0.06419515609741211,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,59,0.06031012535095215,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,60,0.06444525718688965,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,61,0.06484198570251465,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,62,0.06657195091247559,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,63,0.0646820068359375,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,64,0.05964326858520508,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,65,0.07144904136657715,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,66,0.064788818359375,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,67,0.06345129013061523,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,68,0.06473088264465332,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,69,0.059014081954956055,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,70,0.06036829948425293,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,71,0.05892038345336914,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,72,0.05963921546936035,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,73,0.06271696090698242,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,74,0.08634805679321289,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,75,0.05462074279785156,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,76,0.07187080383300781,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,77,0.05939197540283203,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,78,0.05724191665649414,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,79,0.05587196350097656,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,80,0.055896759033203125,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,81,0.059661149978637695,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,82,0.05602908134460449,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,83,0.056487083435058594,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,84,0.05555605888366699,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,85,0.0603640079498291,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,86,0.06346011161804199,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,87,0.06066727638244629,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,88,0.06044793128967285,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,89,0.06051802635192871,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,90,0.05873990058898926,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,91,0.055799007415771484,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,92,0.05570197105407715,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,93,0.060112953186035156,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,94,0.06167912483215332,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,95,0.06686592102050781,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,96,0.05964016914367676,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,97,0.06053018569946289,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,98,0.06802582740783691,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,99,0.06021404266357422,200,{'label': 'REAL'}
+3,real,It is often very hot during the summer months in Australia.,100,0.05919313430786133,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,1,0.0586087703704834,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,2,0.05610299110412598,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,3,0.05577492713928223,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,4,0.055787086486816406,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,5,0.05602097511291504,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,6,0.05581068992614746,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,7,0.06018400192260742,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,8,0.056381940841674805,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,9,0.05979132652282715,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,10,0.06046724319458008,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,11,0.060289621353149414,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,12,0.0591738224029541,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,13,0.05594301223754883,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,14,0.05988001823425293,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,15,0.05623793601989746,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,16,0.055644989013671875,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,17,0.06137990951538086,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,18,0.06013083457946777,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,19,0.06443500518798828,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,20,0.06364607810974121,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,21,0.059342145919799805,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,22,0.0599360466003418,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,23,0.0646660327911377,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,24,0.05886101722717285,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,25,0.06000685691833496,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,26,0.064208984375,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,27,0.05965614318847656,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,28,0.06006503105163574,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,29,0.05929708480834961,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,30,0.0644989013671875,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,31,0.06330585479736328,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,32,0.0559842586517334,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,33,0.055855751037597656,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,34,0.05618000030517578,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,35,0.05673074722290039,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,36,0.06378316879272461,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,37,0.06038498878479004,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,38,0.059700965881347656,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,39,0.06758618354797363,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,40,0.06024026870727539,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,41,0.06689000129699707,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,42,0.060565948486328125,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,43,0.056517839431762695,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,44,0.06391620635986328,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,45,0.06362700462341309,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,46,0.056112051010131836,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,47,0.05986523628234863,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,48,0.06018376350402832,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,49,0.06017732620239258,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,50,0.06007790565490723,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,51,0.062236785888671875,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,52,0.06211686134338379,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,53,0.05956697463989258,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,54,0.05958199501037598,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,55,0.06395697593688965,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,56,0.05985212326049805,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,57,0.06040596961975098,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,58,0.06053304672241211,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,59,0.06296300888061523,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,60,0.05987906455993652,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,61,0.07259202003479004,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,62,0.059294939041137695,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,63,0.06012296676635742,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,64,0.06245708465576172,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,65,0.056876182556152344,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,66,0.05636787414550781,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,67,0.06043601036071777,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,68,0.05895590782165527,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,69,0.055909156799316406,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,70,0.060095787048339844,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,71,0.05659008026123047,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,72,0.05547380447387695,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,73,0.055880069732666016,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,74,0.05614185333251953,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,75,0.0578608512878418,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,76,0.0756230354309082,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,77,0.05977821350097656,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,78,0.05918693542480469,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,79,0.05974006652832031,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,80,0.060518741607666016,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,81,0.05978512763977051,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,82,0.05974102020263672,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,83,0.0567626953125,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,84,0.059166908264160156,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,85,0.060041189193725586,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,86,0.08753108978271484,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,87,0.05587887763977051,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,88,0.05591702461242676,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,89,0.05731201171875,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,90,0.058998823165893555,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,91,0.06040787696838379,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,92,0.05932807922363281,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,93,0.05625200271606445,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,94,0.05575990676879883,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,95,0.05574917793273926,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,96,0.05598807334899902,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,97,0.05738019943237305,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,98,0.05995583534240723,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,99,0.06374073028564453,200,{'label': 'REAL'}
+4,real,It is often very cold during the summer months in Greenland.,100,0.06371593475341797,200,{'label': 'REAL'}
